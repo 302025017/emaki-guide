@@ -129,5 +129,13 @@ Python 3.9 以上が必要です。
 - 画像ビューア：[OpenSeadragon](https://openseadragon.github.io/)（BSD-3-Clause、`static/vendor/openseadragon/`）
 - AI：Google Gemini API（任意）
 
+## ライセンス（自由に使って・発展させてOK）
+このリポジトリのコードと解説データ（`knowledge/`）は [MIT License](LICENSE) です。
+授業・研究・個人開発などで、自由に使ったり、改造したり、配布したりしてかまいません。条件は、`LICENSE` ファイル（著作権表示）を残すことだけです。無保証なので、解説の内容は使う前に確かめてください。
+
+ただし、次のものはこのライセンスの対象外で、それぞれの条件に従います。
+- 絵巻の画像：国立国会図書館デジタルコレクション（パブリックドメイン）
+- `static/vendor/openseadragon/`：OpenSeadragon（BSD-3-Clause）
+
 ## 関連
 - 前身のプロトタイプ：[shigisan-emaki-viewer](https://github.com/302025017/shigisan-emaki-viewer)（3場面・Gemini による Q&A を Flask で試作したもの）
