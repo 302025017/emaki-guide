@@ -576,6 +576,7 @@
       <h3>AI回答を使う（任意）</h3>
       <p>自分の Gemini API キーを入れると、自由な質問や「範囲を選んで質問」にAIが答えます。
         キーは <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a> で無料で作れます。</p>
+      <p class="note">※ 大学・学校・会社のGoogleアカウントでは、管理者の設定でキーを作れないことがあります（「Project creation is disabled for your organization」と表示されます）。その場合は個人のGmailアカウントで作ってください。</p>
       <label>APIキー<input id="setKey" type="password" autocomplete="off" spellcheck="false" placeholder="未設定（検索モードで回答）"></label>
       <label>モデル<input id="setModel" type="text" spellcheck="false" placeholder="gemini-3.1-flash-lite"></label>
       <div class="actions"><button type="button" class="more" id="setSave">保存</button>

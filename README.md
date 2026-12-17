@@ -45,11 +45,17 @@
 
 何も設定しなくても、解説データベースの検索で回答します。AIに自由に答えてほしいときは：
 
-1. [Google AI Studio](https://aistudio.google.com/apikey) で Gemini API キーを作る（無料）
+1. [Google AI Studio](https://aistudio.google.com/apikey) で Gemini API キーを作る（無料）。**個人のGoogleアカウント（Gmail）でログインする**こと（下の注意を参照）
 2. 画面右上の「解説DB検索モード」をクリック → APIキーを貼り付けて「保存」
 3. 右上が「AI回答モード」になれば完了
 
 ![AI回答の設定](docs/images/settings.jpg)
+
+> **⚠ 大学・学校・会社のGoogleアカウントではキーを作れないことがあります**
+> 組織のアカウントは、管理者の設定で Google Cloud の利用が止められていることが多く、キーを作ろうとすると
+> `Failed to create project. Project creation is disabled for your organization.` と表示されます。
+> この場合は、**個人のGmailアカウント**でログインし直して作ってください（シークレットウィンドウを使うと切り替えが簡単です）。
+> 無料枠で使う限り、クレジットカードの登録は不要です。
 
 - キーは**自分のブラウザの中（localStorage）にだけ保存**され、このサイトの管理者には届きません。質問するとき、ブラウザから直接 Google に送られます。
 - 無料枠の上限に達すると、自動で検索モードに切り替わって回答を続けます。
