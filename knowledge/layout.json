@@ -1,0 +1,596 @@
+{
+ "1": {
+  "volume": 1,
+  "pid": "2574276",
+  "title": "山崎長者の巻（飛倉の巻）",
+  "ndl_label": "志貴山縁起. [1]",
+  "width": 7685,
+  "height": 7276,
+  "band": [
+   0.11,
+   0.82
+  ],
+  "median_step": 0.8093,
+  "frames": [
+   {
+    "n": 3,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000003",
+    "pos": 0.0,
+    "step": 0.6968
+   },
+   {
+    "n": 4,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000004",
+    "pos": 0.6968,
+    "step": 0.8093
+   },
+   {
+    "n": 5,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000005",
+    "pos": 1.5062,
+    "step": 0.8093
+   },
+   {
+    "n": 6,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000006",
+    "pos": 2.3155,
+    "step": 0.8327
+   },
+   {
+    "n": 7,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000007",
+    "pos": 3.1482,
+    "step": 0.8093
+   },
+   {
+    "n": 8,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000008",
+    "pos": 3.9575,
+    "step": 0.8093
+   },
+   {
+    "n": 9,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000009",
+    "pos": 4.7668,
+    "step": 0.8322
+   },
+   {
+    "n": 10,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000010",
+    "pos": 5.599,
+    "step": 0.798
+   },
+   {
+    "n": 11,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000011",
+    "pos": 6.397,
+    "step": 0.8093
+   },
+   {
+    "n": 12,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000012",
+    "pos": 7.2063,
+    "step": 0.8298
+   },
+   {
+    "n": 13,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000013",
+    "pos": 8.0362,
+    "step": 0.8613
+   },
+   {
+    "n": 14,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000014",
+    "pos": 8.8975,
+    "step": 0.81
+   },
+   {
+    "n": 15,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000015",
+    "pos": 9.7075,
+    "step": 0.869
+   },
+   {
+    "n": 16,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000016",
+    "pos": 10.5765,
+    "step": 0.8087
+   },
+   {
+    "n": 17,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000017",
+    "pos": 11.3852,
+    "step": 0.7138
+   },
+   {
+    "n": 18,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000018",
+    "pos": 12.099,
+    "step": 0.657
+   },
+   {
+    "n": 19,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000019",
+    "pos": 12.756,
+    "step": 0.8802
+   },
+   {
+    "n": 20,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000020",
+    "pos": 13.6362,
+    "step": 0.583
+   },
+   {
+    "n": 21,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000021",
+    "pos": 14.2192,
+    "step": 0.684
+   },
+   {
+    "n": 22,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000022",
+    "pos": 14.9032,
+    "step": 0.8167
+   },
+   {
+    "n": 23,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000023",
+    "pos": 15.7198,
+    "step": 0.8093
+   },
+   {
+    "n": 24,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000024",
+    "pos": 16.5292,
+    "step": 0.8093
+   },
+   {
+    "n": 25,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574276/R0000025",
+    "pos": 17.3385
+   }
+  ],
+  "ndl_url": "https://dl.ndl.go.jp/pid/2574276",
+  "manifest": "https://dl.ndl.go.jp/api/iiif/2574276/manifest.json"
+ },
+ "2": {
+  "volume": 2,
+  "pid": "2574277",
+  "title": "延喜加持の巻",
+  "ndl_label": "志貴山縁起. [2]",
+  "width": 8109,
+  "height": 7051,
+  "band": [
+   0.075,
+   0.805
+  ],
+  "median_step": 0.784,
+  "frames": [
+   {
+    "n": 3,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000003",
+    "pos": 0.0,
+    "step": 0.6895
+   },
+   {
+    "n": 4,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000004",
+    "pos": 0.6895,
+    "step": 0.784
+   },
+   {
+    "n": 5,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000005",
+    "pos": 1.4735,
+    "step": 0.7977
+   },
+   {
+    "n": 6,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000006",
+    "pos": 2.2712,
+    "step": 0.7725
+   },
+   {
+    "n": 7,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000007",
+    "pos": 3.0437,
+    "step": 0.7917
+   },
+   {
+    "n": 8,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000008",
+    "pos": 3.8353,
+    "step": 0.784
+   },
+   {
+    "n": 9,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000009",
+    "pos": 4.6193,
+    "step": 0.785
+   },
+   {
+    "n": 10,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000010",
+    "pos": 5.4043,
+    "step": 0.784
+   },
+   {
+    "n": 11,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000011",
+    "pos": 6.1883,
+    "step": 0.7543
+   },
+   {
+    "n": 12,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000012",
+    "pos": 6.9427,
+    "step": 0.7878
+   },
+   {
+    "n": 13,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000013",
+    "pos": 7.7305,
+    "step": 0.784
+   },
+   {
+    "n": 14,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000014",
+    "pos": 8.5145,
+    "step": 0.7862
+   },
+   {
+    "n": 15,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000015",
+    "pos": 9.3007,
+    "step": 0.5893
+   },
+   {
+    "n": 16,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000016",
+    "pos": 9.89,
+    "step": 0.5805
+   },
+   {
+    "n": 17,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000017",
+    "pos": 10.4705,
+    "step": 0.776
+   },
+   {
+    "n": 18,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000018",
+    "pos": 11.2465,
+    "step": 0.5947
+   },
+   {
+    "n": 19,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000019",
+    "pos": 11.8412,
+    "step": 0.784
+   },
+   {
+    "n": 20,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000020",
+    "pos": 12.6252,
+    "step": 0.7965
+   },
+   {
+    "n": 21,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000021",
+    "pos": 13.4217,
+    "step": 0.7963
+   },
+   {
+    "n": 22,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000022",
+    "pos": 14.218,
+    "step": 0.7858
+   },
+   {
+    "n": 23,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000023",
+    "pos": 15.0038,
+    "step": 0.794
+   },
+   {
+    "n": 24,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000024",
+    "pos": 15.7978,
+    "step": 0.7875
+   },
+   {
+    "n": 25,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000025",
+    "pos": 16.5853,
+    "step": 0.784
+   },
+   {
+    "n": 26,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000026",
+    "pos": 17.3693,
+    "step": 0.784
+   },
+   {
+    "n": 27,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000027",
+    "pos": 18.1533,
+    "step": 0.7878
+   },
+   {
+    "n": 28,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000028",
+    "pos": 18.9412,
+    "step": 0.7883
+   },
+   {
+    "n": 29,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000029",
+    "pos": 19.7295,
+    "step": 0.6118
+   },
+   {
+    "n": 30,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000030",
+    "pos": 20.3413,
+    "step": 0.6683
+   },
+   {
+    "n": 31,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000031",
+    "pos": 21.0097,
+    "step": 0.7385
+   },
+   {
+    "n": 32,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000032",
+    "pos": 21.7482,
+    "step": 0.6827
+   },
+   {
+    "n": 33,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000033",
+    "pos": 22.4308,
+    "step": 0.8673
+   },
+   {
+    "n": 34,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574277/R0000034",
+    "pos": 23.2982
+   }
+  ],
+  "ndl_url": "https://dl.ndl.go.jp/pid/2574277",
+  "manifest": "https://dl.ndl.go.jp/api/iiif/2574277/manifest.json"
+ },
+ "3": {
+  "volume": 3,
+  "pid": "2574278",
+  "title": "尼公の巻",
+  "ndl_label": "志貴山縁起. [3]",
+  "width": 8461,
+  "height": 7220,
+  "band": [
+   0.105,
+   0.81
+  ],
+  "median_step": 0.7488,
+  "frames": [
+   {
+    "n": 3,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000003",
+    "pos": 0.0,
+    "step": 0.6552
+   },
+   {
+    "n": 4,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000004",
+    "pos": 0.6552,
+    "step": 0.8
+   },
+   {
+    "n": 5,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000005",
+    "pos": 1.4552,
+    "step": 0.7525
+   },
+   {
+    "n": 6,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000006",
+    "pos": 2.2077,
+    "step": 0.7347
+   },
+   {
+    "n": 7,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000007",
+    "pos": 2.9423,
+    "step": 0.7688
+   },
+   {
+    "n": 8,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000008",
+    "pos": 3.7112,
+    "step": 0.7812
+   },
+   {
+    "n": 9,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000009",
+    "pos": 4.4923,
+    "step": 0.754
+   },
+   {
+    "n": 10,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000010",
+    "pos": 5.2463,
+    "step": 0.561
+   },
+   {
+    "n": 11,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000011",
+    "pos": 5.8073,
+    "step": 0.7488
+   },
+   {
+    "n": 12,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000012",
+    "pos": 6.5562,
+    "step": 0.7153
+   },
+   {
+    "n": 13,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000013",
+    "pos": 7.2715,
+    "step": 0.7582
+   },
+   {
+    "n": 14,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000014",
+    "pos": 8.0297,
+    "step": 0.7758
+   },
+   {
+    "n": 15,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000015",
+    "pos": 8.8055,
+    "step": 0.7605
+   },
+   {
+    "n": 16,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000016",
+    "pos": 9.566,
+    "step": 0.7433
+   },
+   {
+    "n": 17,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000017",
+    "pos": 10.3093,
+    "step": 0.7748
+   },
+   {
+    "n": 18,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000018",
+    "pos": 11.0842,
+    "step": 0.6598
+   },
+   {
+    "n": 19,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000019",
+    "pos": 11.744,
+    "step": 0.7488
+   },
+   {
+    "n": 20,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000020",
+    "pos": 12.4928,
+    "step": 0.7488
+   },
+   {
+    "n": 21,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000021",
+    "pos": 13.2417,
+    "step": 0.736
+   },
+   {
+    "n": 22,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000022",
+    "pos": 13.9777,
+    "step": 0.7488
+   },
+   {
+    "n": 23,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000023",
+    "pos": 14.7265,
+    "step": 0.7488
+   },
+   {
+    "n": 24,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000024",
+    "pos": 15.4753,
+    "step": 0.6897
+   },
+   {
+    "n": 25,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000025",
+    "pos": 16.165,
+    "step": 0.7753
+   },
+   {
+    "n": 26,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000026",
+    "pos": 16.9403,
+    "step": 0.7488
+   },
+   {
+    "n": 27,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000027",
+    "pos": 17.6892,
+    "step": 0.6818
+   },
+   {
+    "n": 28,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000028",
+    "pos": 18.371,
+    "step": 0.7332
+   },
+   {
+    "n": 29,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000029",
+    "pos": 19.1042,
+    "step": 0.7592
+   },
+   {
+    "n": 30,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000030",
+    "pos": 19.8633,
+    "step": 0.7747
+   },
+   {
+    "n": 31,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000031",
+    "pos": 20.638,
+    "step": 0.7392
+   },
+   {
+    "n": 32,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000032",
+    "pos": 21.3772,
+    "step": 0.7488
+   },
+   {
+    "n": 33,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000033",
+    "pos": 22.126,
+    "step": 0.7488
+   },
+   {
+    "n": 34,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000034",
+    "pos": 22.8748,
+    "step": 0.8462
+   },
+   {
+    "n": 35,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000035",
+    "pos": 23.721,
+    "step": 0.7488
+   },
+   {
+    "n": 36,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000036",
+    "pos": 24.4698,
+    "step": 0.7488
+   },
+   {
+    "n": 37,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000037",
+    "pos": 25.2187,
+    "step": 0.7117
+   },
+   {
+    "n": 38,
+    "service": "https://dl.ndl.go.jp/api/iiif/2574278/R0000038",
+    "pos": 25.9303
+   }
+  ],
+  "ndl_url": "https://dl.ndl.go.jp/pid/2574278",
+  "manifest": "https://dl.ndl.go.jp/api/iiif/2574278/manifest.json"
+ }
+}

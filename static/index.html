@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="国宝『信貴山縁起絵巻』を眺めながら、気になったことをその場で質問できる鑑賞支援Webアプリ">
+  <title>絵巻ガイド ― 信貴山縁起絵巻</title>
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="seal">絵</span>
+    <div>
+      <h1>信貴山縁起絵巻 鑑賞ガイド</h1>
+      <p class="sub">絵巻を眺めながら、気になったことをその場で質問できます</p>
+    </div>
+  </div>
+  <nav class="vol-tabs" id="volTabs" aria-label="巻の切り替え"></nav>
+  <button type="button" class="mode" id="modeBadge" title=""></button>
+</header>
+
+<main class="layout">
+  <section class="stage">
+    <div class="viewer-wrap">
+      <div id="viewer" class="viewer" aria-label="絵巻ビューア"></div>
+      <div id="selectLayer" class="select-layer" hidden><div id="selectBox" class="select-box" hidden></div>
+        <p class="select-hint">気になる部分をドラッグで囲んでください（Escでやめる）</p></div>
+      <div class="viewer-tools">
+        <button id="btnNext" class="tool" title="物語の先へ（左へ進む）">◀ 先へ</button>
+        <button id="btnPrev" class="tool" title="物語を戻る（右へ戻る）">戻る ▶</button>
+        <button id="btnRegion" class="tool accent" title="範囲を選んで質問">⬚ 範囲を選んで質問</button>
+      </div>
+      <div class="viewer-pos" id="posLabel"></div>
+      <p class="credit">画像：国立国会図書館デジタルコレクション『志貴山縁起』（江戸中期写・パブリックドメイン）</p>
+    </div>
+
+    <div class="timeline" id="timeline" aria-label="場面の一覧（右が物語の始まり）">
+      <div class="tl-track" id="tlTrack"></div>
+      <div class="tl-window" id="tlWindow"></div>
+    </div>
+    <p class="tl-caption"><span>← 物語の終わり</span><span>場面をクリックで移動</span><span>物語の始まり →</span></p>
+
+    <article class="scene-card" id="sceneCard" aria-live="polite"></article>
+  </section>
+
+  <aside class="panel">
+    <div class="panel-tabs" role="tablist">
+      <button role="tab" class="ptab active" data-tab="chat">質問する</button>
+      <button role="tab" class="ptab" data-tab="people">登場人物</button>
+      <button role="tab" class="ptab" data-tab="terms">用語</button>
+      <button role="tab" class="ptab" data-tab="about">作品について</button>
+    </div>
+
+    <section class="tab-body active" id="tab-chat">
+      <div class="chat" id="chat"></div>
+      <div class="chips" id="suggest"></div>
+      <form class="composer" id="composer" autocomplete="off">
+        <div class="attach" id="attach" hidden>
+          <img id="attachImg" alt="選択した範囲">
+          <span>選んだ範囲について質問します</span>
+          <button type="button" id="attachClear" aria-label="範囲の選択を取り消す">×</button>
+        </div>
+        <div class="input-row">
+          <input id="q" type="text" maxlength="300" placeholder="例：この人は誰？ ここでは何が起きている？">
+          <button id="send" type="submit">送信</button>
+        </div>
+        <div class="detail-toggle" role="radiogroup" aria-label="回答のくわしさ">
+          <span>回答：</span>
+          <label><input type="radio" name="detail" value="short" checked> かんたん</label>
+          <label><input type="radio" name="detail" value="long"> くわしく</label>
+        </div>
+      </form>
+    </section>
+
+    <section class="tab-body" id="tab-people"></section>
+    <section class="tab-body" id="tab-terms"></section>
+    <section class="tab-body" id="tab-about"></section>
+  </aside>
+</main>
+
+<script src="static/vendor/openseadragon/openseadragon.min.js"></script>
+<script src="static/engine.js"></script>
+<script src="static/app.js"></script>
+</body>
+</html>
